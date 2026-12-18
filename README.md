@@ -1,10 +1,6 @@
 # Actividad Práctica: Programación Orientada a Objetos en Python
-
-Programa básico en Python desarrollado en Visual Studio Code que modela una **Cuenta Bancaria** aplicando clase, atributos, métodos y creación de objetos.
-
-**Unversidad Estatal Amazónica**   
-**Lenguaje:** Python   
 **Entorno de desarrollo:** Visual Studio Code
+Programa en Python que modela una **Cuenta Bancaria** aplicando clase, atributos, métodos y creación de objetos.
 
 ## Archivo incluido
 - `cuenta_bancaria.py`: contiene la clase `CuentaBancaria` y la prueba con dos objetos diferentes.
